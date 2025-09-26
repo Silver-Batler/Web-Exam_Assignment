@@ -1,0 +1,120 @@
+.cart {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 20px;
+}
+
+.remove-from-cart-button {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--danger-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    position: absolute;
+    bottom: 15px;
+    left: 15px;  
+    right: 15px;
+    width: calc(100% - 30px);
+}
+
+/* --- ФОРМА ОФОРМЛЕНИЯ ЗАКАЗА --- */
+.order-form-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+}
+.order-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+.form-group label {
+    margin-bottom: 5px;
+}
+.form-group input, .form-group select, .form-group textarea {
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.checkbox-group {
+    flex-direction: row;
+    align-items: center;
+}
+.total-cost {
+    grid-column: 2 / 3;
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+    align-self: center;
+}
+.form-buttons {
+    grid-column: 2 / 3;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.reset-button, .submit-button {
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+.reset-button {
+    background-color: #ccc;
+}
+.submit-button {
+    background-color: var(--primary-color);
+    color: white;
+}
+.form-group {
+    position: relative;
+    padding-bottom: 20px; /* Оставляем место для сообщения об ошибке */
+}
+
+.error-message {
+    color: var(--danger-color);
+    font-size: 12px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: none; /* Скрываем по умолчанию */
+}
+
+/* Стили для поля, которое не прошло валидацию */
+.form-group.invalid input,
+.form-group.invalid select,
+.form-group.invalid textarea {
+    border-color: var(--danger-color);
+    background-color: #fffafa;
+}
+
+/* Показываем сообщение об ошибке, когда у родителя есть класс invalid */
+.form-group.invalid .error-message {
+    display: block;
+}
+
+/* --- АДАПТИВНОСТЬ ДЛЯ КОРЗИНЫ --- */
+@media (max-width: 768px) {
+    .order-form {
+        grid-template-columns: 1fr;
+    }
+    .total-cost, .form-buttons {
+        grid-column: 1 / 2;
+        text-align: left;
+        justify-content: flex-start;
+    }
+}

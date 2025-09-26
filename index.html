@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">Sell Everything</a>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Введите запрос">
+                    <div id="autocomplete-list" class="autocomplete-items"></div>
+                    <button class="search-button">Найти</button>
+                </div>
+                <div class="header-icons">
+                    <a href="cart.html" class="cart-icon">🛒</a>
+                    <a href="orders.html" class="user-icon">👤</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="notification-area" class="notification-area"></div>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+
+                <section class="catalog">
+                    <div class="catalog-header">
+                        <h2>Каталог</h2>
+                        <select id="sort-select">
+                            <option value="rating_desc">По убыванию рейтинга</option>
+                            <option value="rating_asc">По возрастанию рейтинга</option>
+                            <option value="price_desc">По убыванию цены</option>
+                            <option value="price_asc">По возрастанию цены</option>
+                        </select>
+                    </div>
+                    <div id="product-grid" class="product-grid">
+                        <!-- Карточки товаров будут загружены динамически -->
+                    </div>
+                    <button id="load-more-button" class="load-more-button">Загрузить ещё</button>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sell Everything</p>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
