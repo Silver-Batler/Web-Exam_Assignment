@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Смартфон Pro X",
+    "rating": 4.6,
+    "actual_price": 69990,
+    "discount_price": 64990,
+    "image_url": "https://via.placeholder.com/300x300?text=Pro+X"
+  },
+  {
+    "id": 2,
+    "name": "Ноутбук Ultra 15",
+    "rating": 4.8,
+    "actual_price": 129990,
+    "discount_price": null,
+    "image_url": "https://via.placeholder.com/300x300?text=Ultra+15"
+  },
+  {
+    "id": 3,
+    "name": "Наушники Noise Cancel 700",
+    "rating": 4.4,
+    "actual_price": 19990,
+    "discount_price": 16990,
+    "image_url": "https://via.placeholder.com/300x300?text=NC+700"
+  },
+  {
+    "id": 4,
+    "name": "Смарт-часы Fit 3",
+    "rating": 4.2,
+    "actual_price": 14990,
+    "discount_price": 12990,
+    "image_url": "https://via.placeholder.com/300x300?text=Fit+3"
+  },
+  {
+    "id": 5,
+    "name": "Планшет Tab S",
+    "rating": 4.5,
+    "actual_price": 49990,
+    "discount_price": 44990,
+    "image_url": "https://via.placeholder.com/300x300?text=Tab+S"
+  },
+  {
+    "id": 6,
+    "name": "Фотоаппарат Mirrorless M10",
+    "rating": 4.1,
+    "actual_price": 89990,
+    "discount_price": null,
+    "image_url": "https://via.placeholder.com/300x300?text=M10"
+  }
+]
